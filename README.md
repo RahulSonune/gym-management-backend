@@ -111,3 +111,5 @@ Key settings in `application.yml`:
 - `spring.datasource.*` — MySQL connection
 - `app.jwt.secret` — change in production
 - `app.cors.allowed-origins` — frontend origin(s)
+# gym-management-backend
+gym management backend
